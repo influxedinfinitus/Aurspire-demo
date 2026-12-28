@@ -1,6 +1,6 @@
 """Rebuild descriptive BTC transmission figures and CSVs from the public export.
 
-Run: python explore.py
+Run: python explore_data.py
 Requires: pandas, numpy, matplotlib.
 """
 from pathlib import Path
